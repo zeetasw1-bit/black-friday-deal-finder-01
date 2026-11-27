@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FridayFinds — Real Black Friday Deals, Checked Today</title>
+<meta name="description" content="35 real Black Friday deals, each with its store, sale price, usual price and check time — and an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="./style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">Black Friday · 27 Nov 2026 · Cyber Monday 30 Nov</p>
+    <h1>FridayFinds</h1>
+    <p class="tagline">Real Black Friday deals, checked today — with an honest verdict on each one.</p>
+    <ul class="stats">
+      <li><strong id="stat-deals">–</strong> deals</li>
+      <li><strong id="stat-saved">–</strong> total saving if you bought one of each</li>
+      <li><strong id="stat-stores">–</strong> stores</li>
+    </ul>
+    <p class="checked-line" id="checked-line"></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="controls" aria-label="Find a deal">
+    <label class="search-label">Search
+      <input id="search" type="search" placeholder="Try “AirPods”, “TV”, “Dyson”…" autocomplete="off">
+    </label>
+    <label>Category
+      <select id="category"><option>All</option></select>
+    </label>
+    <label>Store
+      <select id="store"><option>All</option></select>
+    </label>
+    <label>Min. discount
+      <select id="discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="best">Best verdict first</option>
+        <option value="pct">Biggest % off</option>
+        <option value="saved">Biggest $ saving</option>
+        <option value="price">Lowest price</option>
+      </select>
+    </label>
+  </section>
+
+  <p id="count" class="count" aria-live="polite"></p>
+  <div id="view"></div>
+
+  <section class="legend" aria-label="What the verdicts mean">
+    <h2>What the verdicts mean</h2>
+    <ul>
+      <li><span class="verdict verdict-new-low">NEW LOW</span> — a source calls it the lowest price ever tracked, or it is 60%+ off.</li>
+      <li><span class="verdict verdict-strong">STRONG DEAL</span> — 35–59% off, or $150+ saved.</li>
+      <li><span class="verdict verdict-solid">SOLID DEAL</span> — 15–34% off.</li>
+      <li><span class="verdict verdict-routine">ROUTINE SALE</span> — under 15% off. Fine if you needed it anyway; not a reason to buy.</li>
+    </ul>
+    <p>Every discount is computed from the sale price and the usual price on the card — never typed in by hand. A store link opens that store's own search for the exact product, so you can confirm the live price before you buy.</p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>FridayFinds is an independent deal finder. Prices were read on 27 Nov 2026 from the source named on each deal; they move during Black Friday, so check the price at checkout. “Usual price” is the store's list price as reported by that source. FridayFinds is not affiliated with Amazon, Best Buy, Walmart or any brand listed.</p>
+</footer>
+
+<script type="module" src="./app.js"></script>
+</body>
+</html>
